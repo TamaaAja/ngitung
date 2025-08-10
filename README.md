@@ -1,0 +1,2 @@
+# ngitung
+ngitung yuuu
